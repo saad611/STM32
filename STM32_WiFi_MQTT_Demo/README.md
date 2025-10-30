@@ -27,6 +27,5 @@ Payload: {"temp":25.4,"hum":61.2}
 ```
 
 ## Results
-✅ Stable connection for 24+ hours  
 ✅ <1% packet loss  
 ✅ Modular, extendable code for production IoT firmware
